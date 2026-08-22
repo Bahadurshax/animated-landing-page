@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Agent tooling: vendored skills, local settings and session state
+.agents/
+.claude/
+.impeccable/
+skills-lock.json
+
+# Source originals for the note photography; the .webp variants are what ship
+public/images/*.jpeg
